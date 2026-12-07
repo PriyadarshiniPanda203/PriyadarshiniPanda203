@@ -40,6 +40,19 @@ Git • GitHub • VS Code
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [TimePass](YOUR_GITHUB_REPO_LINK) | Full Stack Social Media Application | React, Node.js, Express, MongoDB |
+| [Portfolio](YOUR_GITHUB_REPO_LINK) | Personal Portfolio Website | React, Tailwind CSS |
+| [AI Resume Builder](YOUR_GITHUB_REPO_LINK) | AI-powered Resume Builder | React, JavaScript, Node.js |
+
+---
+
+
+
+
 ### 🤝 Connect With Me
 
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/priyadarshinipanda)
