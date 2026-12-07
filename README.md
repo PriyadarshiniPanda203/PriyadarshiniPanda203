@@ -17,20 +17,37 @@ I enjoy building responsive, user-friendly web applications and exploring modern
 
 ---
 
-### 🛠️ Tech Stack
+---
 
-**Frontend**
+## 💜 Tech Stack & Tools
 
-HTML • CSS • JavaScript • React.js • Bootstrap • Tailwind CSS
+### 🎨 Frontend Development
 
-**Backend & Database**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
+</p>
 
-Node.js (Learning) • MongoDB • SQL
+### ⚙️ Backend Development
 
-**Tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-Git • GitHub • VS Code
+<sub>🌱 Currently learning Node.js and Express.js</sub>
 
+### 🗄️ Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 🧰 Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+---
 ---
 ### 📊 GitHub Statistics
 
