@@ -28,7 +28,6 @@ I enjoy building responsive, user-friendly web applications and exploring modern
 </p>
 
 ### ⚙️ Backend Development
-
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
@@ -36,7 +35,6 @@ I enjoy building responsive, user-friendly web applications and exploring modern
 <sub>🌱 Currently learning Node.js and Express.js</sub>
 
 ### 🗄️ Database
-
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
