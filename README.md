@@ -1,4 +1,7 @@
-# 👋 Hi, I'm Priyadarshini Panda
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Priyadarshini+Panda;MERN+Stack+Developer;Frontend+Developer;Building+Web+Experiences" />
+</p>
 
 ### 💻 MERN Stack Developer | Frontend Developer | Tech Enthusiast
 
